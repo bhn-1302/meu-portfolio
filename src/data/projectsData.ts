@@ -11,20 +11,17 @@ export const projects = [
   },
   {
     id: 2,
-    title: "GameVerse",
+    title: "FitGuide AI",
     description:
-      "Catálogo visual de jogos que reúne títulos de diferentes eras (8-bit, 16-bit, PS2 e Next Gen) em uma landing page vibrante e interativa, com estética retrô/neon e efeitos visuais imersivos.",
+      "FitGuide IA é uma aplicação mobile-first que utiliza Inteligência Artificial para gerar recomendações personalizadas de atividades físicas com base no perfil do usuário. O projeto foi desenvolvido com foco em experiência do usuário, simplicidade e boas práticas de frontend, sendo ideal para uso em dispositivos móveis.",
     techs: [
       "React",
       "TypeScript",
       "Tailwind",
-      "Framer Motion",
-      "Lucide Icons",
-      "CSS Scanlines",
     ],
-    image: "/images/projeto-dois.png",
-    link: "https://gameverse-landing.netlify.app/",
-    repo: "https://github.com/bhn-1302/gameverse",
+    image: "/images/projeto-img.png",
+    link: "https://fitguideapi.netlify.app/",
+    repo: "https://github.com/bhn-1302/fitguide-ai",
   },
   {
     id: 3,

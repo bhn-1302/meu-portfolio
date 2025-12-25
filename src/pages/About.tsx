@@ -23,7 +23,7 @@ export const About = () => {
           className="lg:col-span-2 space-y-6"
         >
           <p className="text-[17px] text-slate-700 dark:text-slate-300 font-sans leading-relaxed tracking-wide">
-            Sou Desenvolvedor Front-End em início de carreira, com uma base
+            Sou Desenvolvedor Front-End, com uma base
             sólida em HTML5, CSS3, JavaScript (ES6+), React com Vite,
             TypeScript, Tailwind CSS, Zustand e integração com APIs REST. Também
             tenho experiência com Git/GitHub, testes com Jest, e conhecimentos
@@ -57,7 +57,7 @@ export const About = () => {
           <p className="text-[17px] text-slate-700 dark:text-slate-300 font-sans leading-relaxed tracking-wide">
             Sou dedicado, proativo e organizado, com facilidade em trabalhar em
             equipe e resolver problemas. Busco minha primeira oportunidade como
-            Desenvolvedor Front-End Júnior para aplicar meus conhecimentos,
+            Desenvolvedor Front-End para aplicar meus conhecimentos,
             evoluir constantemente e contribuir com soluções modernas —
             inclusive utilizando ferramentas de IA de forma responsável e
             produtiva.
