@@ -38,9 +38,9 @@ export const Process = () => {
     {
       id: 5,
       icon: "🚀",
-      title: "Finalizar",
+      title: "Entregar",
       description:
-        "Refino desempenho, acessibilidade e deixo tudo pronto para crescer.",
+        "Publico, documento, monitoro e deixo a solução preparada para evolução futura.",
     },
   ];
 
@@ -48,7 +48,7 @@ export const Process = () => {
     <section id="process" className="py-2">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl font-semibold mb-12 text-center relative font-display">
-          Como eu resolvo problemas
+          Como desenvolvo soluções
         </h2>
 
         <div className="grid md:grid-cols-5 gap-8 cursor-default">

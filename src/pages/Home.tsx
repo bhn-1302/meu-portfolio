@@ -4,8 +4,8 @@ import { Typewriter } from "react-simple-typewriter";
 export const Home = () => {
   const words = [
     "Brenno Henrique Do Nascimento",
-    "Front-end Developer",
-    "React • TypeScript • Tailwind",
+    "Front-End Developer",
+    "React • Next.js • TypeScript",
   ];
 
   return (
@@ -32,8 +32,9 @@ export const Home = () => {
         </h2>
 
         <p className="mt-4 text-lg text-slate-600 dark:text-slate-300 max-w-xl font-sans cursor-default">
-          Eu construo interfaces modernas e performáticas focadas em experiência
-          do usuário, acessibilidade e boas práticas de desenvolvimento.
+          Desenvolvedor Front-End focado em React, Next.js e TypeScript,
+          construindo interfaces modernas, acessíveis e escaláveis com atenção à
+          experiência do usuário e boas práticas de desenvolvimento.
         </p>
 
         <div className="mt-8 flex gap-4">

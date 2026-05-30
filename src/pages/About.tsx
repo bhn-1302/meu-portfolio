@@ -23,50 +23,41 @@ export const About = () => {
           className="lg:col-span-2 space-y-6"
         >
           <p className="text-[17px] text-slate-700 dark:text-slate-300 font-sans leading-relaxed tracking-wide">
-            Sou Desenvolvedor Front-End, com uma base
-            sólida em HTML5, CSS3, JavaScript (ES6+), React com Vite,
-            TypeScript, Tailwind CSS, Zustand e integração com APIs REST. Também
-            tenho experiência com Git/GitHub, testes com Jest, e conhecimentos
-            fundamentais de Node.js, Express, SQL e DBeaver, permitindo
-            compreender o fluxo completo de uma aplicação e colaborar com
-            equipes de back-end. Atualmente, estudo e aplico ferramentas de IA
-            generativa, como ChatGPT e Google Gemini, tanto para acelerar
-            processos de desenvolvimento quanto para integrar recursos
-            inteligentes a projetos reais.
+            Sou Desenvolvedor Front-End com foco em React, Next.js, TypeScript e
+            Tailwind CSS. Tenho experiência na construção de aplicações modernas
+            utilizando React Hook Form, Zod, Supabase, consumo de APIs REST,
+            gerenciamento de estado com Zustand e deploy em plataformas como
+            Vercel e Netlify. Também possuo conhecimentos em Node.js, Express e
+            bancos de dados SQL, permitindo compreender o fluxo completo de
+            desenvolvimento de aplicações web.
           </p>
 
           <p className="text-[17px] text-slate-700 dark:text-slate-300 font-sans leading-relaxed tracking-wide">
-            Minha trajetória sempre teve o front-end como foco principal — é
-            onde me sinto motivado, produtivo e criativo. Estudei back-end para
-            ampliar minha visão, mas percebi que meu ponto forte está em
-            construir interfaces, pensar na experiência do usuário e transformar
-            ideias em algo visual e funcional. Ultimamente, venho explorando
-            como a IA pode melhorar a experiência do usuário, automatizar partes
-            do fluxo de desenvolvimento e apoiar decisões técnicas durante o
-            projeto.
+            Minha trajetória sempre esteve voltada para o desenvolvimento de
+            interfaces e experiência do usuário. Além da formação técnica em
+            desenvolvimento web, sou formado em Marketing Digital pelo Centro
+            Universitário UniFavip Wyden, o que fortaleceu minha visão sobre
+            comportamento do usuário, comunicação e criação de produtos digitais
+            orientados a resultados.
           </p>
 
           <p className="text-[17px] text-slate-700 dark:text-slate-300 font-sans leading-relaxed tracking-wide">
-            Concluí minha formação em Desenvolvimento Web, passando por lógica
-            de programação, consumo de APIs com Fetch, manipulação do DOM,
-            React, TypeScript e estilização moderna com Tailwind. Hoje continuo
-            evoluindo através de projetos e estudos constantes, sempre buscando
-            dominar as ferramentas que fazem sentido para minha atuação.
+            Nos últimos projetos trabalhei com aplicações utilizando TypeScript,
+            Next.js, Supabase, testes automatizados, Storybook, validações com
+            Zod e formulários com React Hook Form. Também venho explorando o uso
+            de Inteligência Artificial como apoio ao desenvolvimento,
+            produtividade e criação de soluções digitais.
           </p>
 
           <p className="text-[17px] text-slate-700 dark:text-slate-300 font-sans leading-relaxed tracking-wide">
-            Sou dedicado, proativo e organizado, com facilidade em trabalhar em
-            equipe e resolver problemas. Busco minha primeira oportunidade como
-            Desenvolvedor Front-End para aplicar meus conhecimentos,
-            evoluir constantemente e contribuir com soluções modernas —
-            inclusive utilizando ferramentas de IA de forma responsável e
-            produtiva.
+            Sou uma pessoa organizada, proativa e comprometida com evolução
+            contínua. Busco oportunidades onde eu possa contribuir com projetos
+            reais, aprender com profissionais experientes e crescer como
+            desenvolvedor, entregando soluções modernas, acessíveis e de
+            qualidade.
           </p>
         </motion.div>
 
-        {/* =======================
-            COLUNA DIREITA — CARDS
-        ======================== */}
         <div className="space-y-6">
           {/* CARD — SKILLS TÉCNICAS */}
           <motion.div
@@ -93,26 +84,36 @@ export const About = () => {
                 <span className="font-semibold text-sky-600 dark:text-sky-400">
                   Front-End:
                 </span>{" "}
-                HTML5, CSS3, JavaScript (ES6+), TypeScript, React (Vite),
+                HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js,
                 Tailwind CSS, Context API, Zustand
               </li>
+
               <li>
                 <span className="font-semibold text-sky-600 dark:text-sky-400">
-                  Back-End (Fundamentos):
+                  Back-End:
                 </span>{" "}
-                Node.js, Express.js, SQL, PostgreSQL, DBeaver, Docker (básico)
+                Node.js, Express.js, APIs REST, SQL, PostgreSQL, Supabase
               </li>
+
               <li>
                 <span className="font-semibold text-sky-600 dark:text-sky-400">
                   Ferramentas:
                 </span>{" "}
-                Git, GitHub, Figma, VSCode, ChatGPT, Google Gemini.
+                Git, GitHub, Figma, VS Code, Vercel, Netlify
               </li>
+
               <li>
                 <span className="font-semibold text-sky-600 dark:text-sky-400">
-                  Práticas:
+                  Qualidade:
                 </span>{" "}
-                DOM Manipulation, API Consumption (Fetch), Testes (Jest)
+                Vitest, Storybook, React Hook Form, Zod
+              </li>
+
+              <li>
+                <span className="font-semibold text-sky-600 dark:text-sky-400">
+                  IA:
+                </span>{" "}
+                ChatGPT, GitHub Copilot, Google Gemini
               </li>
             </ul>
           </motion.div>
@@ -173,11 +174,12 @@ export const About = () => {
                 </strong>{" "}
                 Nativo
               </li>
+
               <li>
                 <strong className="text-sky-600 dark:text-sky-400">
                   Inglês:
                 </strong>{" "}
-                Avançado
+                Avançado (Experiência como Professor de Inglês)
               </li>
             </ul>
           </motion.div>

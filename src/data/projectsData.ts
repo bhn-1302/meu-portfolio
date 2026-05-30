@@ -14,11 +14,7 @@ export const projects = [
     title: "FitGuide AI",
     description:
       "FitGuide IA é uma aplicação mobile-first que utiliza Inteligência Artificial para gerar recomendações personalizadas de atividades físicas com base no perfil do usuário. O projeto foi desenvolvido com foco em experiência do usuário, simplicidade e boas práticas de frontend, sendo ideal para uso em dispositivos móveis.",
-    techs: [
-      "React",
-      "TypeScript",
-      "Tailwind",
-    ],
+    techs: ["React", "TypeScript", "Tailwind"],
     image: "/images/projeto-img.png",
     link: "https://fitguideapi.netlify.app/",
     repo: "https://github.com/bhn-1302/fitguide-ai",
@@ -43,13 +39,22 @@ export const projects = [
   },
   {
     id: 4,
-    title: "Menu Digital",
+    title: "Sistema de Enquetes em Tempo Real",
     description:
-      "Cardápio digital moderno, responsivo e fácil de navegar, projetado para restaurantes e lanchonetes que desejam apresentar seus produtos de forma prática e visual.",
-    techs: ["React", "TypeScript", "Tailwind", "Context API"],
+      "Aplicação desenvolvida com Next.js, TypeScript e Supabase para criação e votação em enquetes com atualização em tempo real utilizando Realtime. Inclui validação de formulários, filtros por status e interface responsiva.",
     image: "/images/projeto-quatro.png",
-    link: "https://menu-digital-taupe.vercel.app/",
-    repo: "https://github.com/bhn-1302/menu-digital",
+    techs: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "React Hook Form",
+      "Zod",
+      "Vitest",
+      "Storybook",
+    ],
+    link: "https://teste-tecnico-uniongroup.vercel.app/",
+    repo: "https://github.com/bhn-1302/teste-tecnico-uniongroup",
   },
   {
     id: 5,
